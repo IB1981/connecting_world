@@ -1,0 +1,20 @@
+{
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+  {
+    "source": "/sitemap.xml",
+    "destination": "https://spzyfljpuolcdkljnbsq.supabase.co/functions/v1/sitemap"
+  },
+  {
+    "source": "**",
+    "destination": "/index.html"
+  }
+]
+  }
+}
