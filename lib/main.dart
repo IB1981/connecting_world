@@ -43,12 +43,8 @@ void main() async {
 
   // Initialisation de Supabase
   await Supabase.initialize(
-    url:
-        dotenv.env['SUPABASE_URL'] ??
-        'https://spzyfljpuolcdkljnbsq.supabase.co',
-    anonKey:
-        dotenv.env['SUPABASE_ANON_KEY'] ??
-        'sb_publishable_JxE5Mqjh18UE9WBvRIZb1g_P-v8xfnI',
+    url: dotenv.env['SUPABASE_URL'] ?? '',
+    anonKey: dotenv.env['SUPABASE_ANON_KEY'] ?? '',
   );
 
   runApp(const ConnectingWorldApp());
